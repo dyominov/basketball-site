@@ -6,7 +6,9 @@ import history from "./history";
 import { createStore, applyMiddleware } from "redux";
 import { Provider } from "react-redux";
 import thunk from "redux-thunk";
-import { composeWithDevTools } from "redux-devtools-extension";
+// Redux DevTools are only enabled in development builds, so production users
+// cannot inspect or replay the application state from the browser extension.
+import { composeWithDevTools } from "redux-devtools-extension/developmentOnly";
 import reducers from "./store/reducers";
 import ResultContainer from "./container/ResultContainer";
 
