@@ -14,7 +14,7 @@ class Home extends Component {
     return (
       <div className="container">
         <Button
-          bsStyle="primary"
+          variant="primary"
           className="btn-margin"
           onClick={this.goTo.bind(this, "result")}
         >

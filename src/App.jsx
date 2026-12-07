@@ -1,5 +1,5 @@
 import React, { Component } from "react";
-import { Navbar, Button } from "react-bootstrap";
+import { Button, Container, Navbar } from "react-bootstrap";
 import "./App.css";
 
 class App extends Component {
@@ -18,17 +18,17 @@ class App extends Component {
   render() {
     return (
       <div>
-        <Navbar fluid>
-          <Navbar.Header>
+        <Navbar>
+          <Container fluid>
             <Navbar.Brand>Basketball</Navbar.Brand>
             <Button
-              bsStyle="primary"
+              variant="primary"
               className="btn-margin"
               onClick={this.goTo.bind(this, "result")}
             >
               Home
             </Button>
-          </Navbar.Header>
+          </Container>
         </Navbar>
       </div>
     );

@@ -3,3 +3,8 @@ body {
   padding: 0;
   font-family: sans-serif;
 }
+
+/* Bootstrap 3 made form labels bold; keep that look with Bootstrap 5. */
+label {
+  font-weight: bold;
+}
